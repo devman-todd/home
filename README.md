@@ -1,9 +1,5 @@
-<h2>👋 Hello, I'm Tadeh, currently a SOC Analyst with a strong passion for security monitoring, incident response, and detection engineering. This GitHub repository showcases my dedication to the field and my commitment to continuous learning.</h2>
-
+<h2>👋 Hello, I'm Tadeh, this is where I will attempt to make the leap from a cyber analyst and incident responder to an AI security engineer. I hope the work I showcase here opens new doors for me in the future.
 <h2>👨‍💻 Projects: (Currently under construction🏗️)</h2> 
 
 <h2> 🤳 Get in Touch:</h2>
-
-I'm always excited to connect with like-minded individuals, share knowledge, and collaborate on innovative projects. Feel free to reach out to me on LinkedIn <a href="https://www.linkedin.com/in/tadeh-anbarchian/">here</a>, and let's start a conversation about cybersecurity, emerging threats, or potential opportunities.
-
-Thank you for visiting my GitHub repository.
+LinkedIn <a href="https://www.linkedin.com/in/tadeh-anbarchian/">here</a>
